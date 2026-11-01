@@ -310,7 +310,7 @@ export async function handleMessage(msg, userid, dontWait = false) {
                 rotateOnAttack(msg);
             }
 
-            if (isBounceOnAttack()) {
+            if (isBounceOnAttack(msg)) {
                 bounceOnAttack(msg);
             }
 

@@ -1,5 +1,9 @@
 # Unreleased
 
+## 14.1.7
+
+- Fixed missing variable causing `Bounce on Attack` to not exclude certain animation types
+
 ## 14.1.6
 
 - Fixed `Dodge on Miss` playing on the wrong token (🐛 @TheTenk)
