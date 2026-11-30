@@ -28,8 +28,8 @@
                 "id": "sequencer",
                 "type": "module",
                 "compatibility": {
-                    "minimum": "4.3.0",
-                    "verified": "4.3.0"
+                    "minimum": "4.3.1",
+                    "verified": "4.3.1"
                 }
             },
             {

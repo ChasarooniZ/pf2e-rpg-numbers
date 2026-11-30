@@ -6,12 +6,7 @@ import { shakeScreen } from "./helpers/animation/shakeScreen.js";
 import { shakeOnAttack } from "./helpers/animation/shakeScreenOnAttack.js";
 import { turnTokenOnAttack } from "./helpers/animation/token/turnTokenOnAttack.js";
 import { createAPI } from "./helpers/api.js";
-import {
-    debugLog,
-    doSomethingOnDamageApply,
-    //FinisherDialog,
-    getSetting,
-} from "./helpers/misc.js";
+import { debugLog, doSomethingOnDamageApply, getSetting } from "./helpers/misc.js";
 import { MODULE_ID } from "./helpers/const.js";
 import { getDamageList } from "./helpers/rollTerms.js";
 import {
@@ -200,7 +195,10 @@ export function checkRollNumbers(dat, msg) {
         if (doChecks) {
             generateRollScroll(roll_deets);
         }
-        if (roll_deets.outcome === "criticalSuccess") {
+        if (
+            roll_deets.outcome === "criticalSuccess" &&
+            (roll_deets?.whisper?.length === 0 || roll_deets?.whisper?.includes(game.user.id))
+        ) {
             const fmButton = document.querySelector("#pf2e-rpg-numbers-finishing-move-button");
             if (fmButton) {
                 fmButton.classList.add("glow");
