@@ -1,9 +1,11 @@
 # Unreleased
 
+## 14.1.8
+
 - **Updated**
-  - Fixed issue where Finishing Move would accidentally reveal if a hidden roll was a critical success (🐛 @TheTenk)
-  - Minimum `Sequencer` to version `4.3.1`
-    - Fixes the bug causing sequencer animations to not play properly (🐛 @TheTenk)
+    - Fixed issue where Finishing Move would accidentally reveal if a hidden roll was a critical success (🐛 @TheTenk)
+    - Minimum `Sequencer` to version `4.3.1`
+        - Fixes the bug causing sequencer animations to not play properly (🐛 @TheTenk)
 
 ## 14.1.7
 
