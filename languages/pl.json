@@ -57,6 +57,7 @@
         "shake-on-attack": "Drgania ekranu podczas ataku",
         "rotate": "Obrót",
         "rotate-on-attack": "Obrót podczas ataku",
+        "bounce-on-attack": "Podskok przy ataku",
         "dodge-on-miss": "Uniki celu",
         "finishing-move": {
           "title": "Ciosy kończące"
@@ -337,6 +338,12 @@
             "dodge": "Unik",
             "bounce-off": "Odbijanie"
           }
+        }
+      },
+      "bounce-on-attack": {
+        "enabled": {
+          "name": "Włącz podskok przy ataku",
+          "hint": "Podczas ataku żeton podskakuje w stronę celu."
         }
       },
       "rotate-on-attack": {
@@ -833,6 +840,14 @@
           "yes": "Odtwórz animację",
           "no": "Anuluj animację"
         }
+      },
+      "finishing-move": {
+        "activate": {
+          "title": "Cios kończący",
+          "custom": "Wpisz własny cios kończący…",
+          "recent-items": "Ostatnio użyte przedmioty (do ciosów kończących)",
+          "button": "Pokaż cios kończący"
+        }
       }
     },
     "display-text": {
@@ -850,6 +865,8 @@
             "error": "Błąd: Nieprawidłowa konfiguracja. Ustaw Krytyczny Typ Niepowodzenia dla tego aktora"
           }
         }
+      },
+      "ui": {
       }
     },
     "keybinds": {
